@@ -1,54 +1,96 @@
 <section class="section progression-section" id="progression">
   <div class="section-title-wrapper progression-title-wrapper">
     <div class="container section-title-container">
-      <svg class="paw-icon" width="24" height="24">
-        <use href="./img/sprite.svg#icon-paw"></use>
-      </svg>
-      <h2 class="section-title progression-title">World Map</h2>
-      <svg class="paw-icon" width="24" height="24">
-        <use href="./img/sprite.svg#icon-paw"></use>
-      </svg>
+      <h2 class="section-title progression-title">Districts</h2>
     </div>
   </div>
   <div class="progression-bg-wrapper">
     <div class="container progression-container">
-      <p class="section-subtitle progression-subtitle">Explore step by step</p>
       <div class="progression-content-wrapper">
-        <img
-          class="progression-img"
-          src="./img/progression/progression-img-mob.png"
-          alt="Screenshot of the game"
-          width="160"
-          height="190"
-          loading="lazy"
-        />
-        <p class="progression-top-text">
-          You'll move from one candy-themed world to the next - think chocolate
-          forests, gummy bear valleys, that sort of thing.
+        <p class="section-subtitle progression-subtitle">
+          Every area plays differently
         </p>
-        <p class="progression-bottom-text">
-          Each area has its own look and feel. Progression is clearly visible,
-          creating a sense of movement and discovery.
-        </p>
+        <ul class="progression-list">
+          <li class="progression-list-item">
+            <picture>
+              <source
+                srcset="./img/progression/progression-img1-desk.png"
+                media="(min-width: 1440px)"
+                width="1200"
+                height="500" />
+              <source
+                srcset="./img/progression/progression-img1-mob.png"
+                width="375"
+                height="252" />
+              <img
+                class="progression-img"
+                src="./img/progression/progression-img1-mob.png"
+                alt="Screenshot of the game"
+                width="375"
+                height="252"
+                loading="lazy"
+            /></picture>
+            <div class="progression-item-text-wrapper">
+              <h3 class="progression-item-title">Harbor Square</h3>
+              <p class="progression-item-text">
+                Tourism-focused district with strong passive income.
+              </p>
+            </div>
+          </li>
+          <li class="progression-list-item">
+            <picture>
+              <source
+                srcset="./img/progression/progression-img2-desk.png"
+                media="(min-width: 1440px)"
+                width="1200"
+                height="500" />
+              <source
+                srcset="./img/progression/progression-img2-mob.png"
+                width="375"
+                height="252" />
+              <img
+                class="progression-img"
+                src="./img/progression/progression-img2-mob.png"
+                alt="Screenshot of the game"
+                width="375"
+                height="252"
+                loading="lazy"
+            /></picture>
+            <div class="progression-item-text-wrapper">
+              <h3 class="progression-item-title">Neon Avenue</h3>
+              <p class="progression-item-text">
+                High-risk commercial zone with rapid growth potential.
+              </p>
+            </div>
+          </li>
+          <li class="progression-list-item">
+            <picture>
+              <source
+                srcset="./img/progression/progression-img3-desk.png"
+                media="(min-width: 1440px)"
+                width="1200"
+                height="500" />
+              <source
+                srcset="./img/progression/progression-img3-mob.png"
+                width="375"
+                height="252" />
+              <img
+                class="progression-img"
+                src="./img/progression/progression-img3-mob.png"
+                alt="Screenshot of the game"
+                width="375"
+                height="252"
+                loading="lazy"
+            /></picture>
+            <div class="progression-item-text-wrapper">
+              <h3 class="progression-item-title">Grand Heights</h3>
+              <p class="progression-item-text">
+                Luxury district with premium property upgrades.
+              </p>
+            </div>
+          </li>
+        </ul>
       </div>
-      <picture>
-        <source
-          srcset="./img/progression/progression-bg-desk.jpg"
-          media="(min-width: 1440px)"
-          width="1440"
-          height="720" />
-        <source
-          srcset="./img/progression/progression-bg-mob.jpg"
-          width="375"
-          height="235" />
-        <img
-          class="progression-bg-img"
-          src="./img/progression/progression-bg-mob.jpg"
-          alt="Screenshot of the game"
-          width="375"
-          height="235"
-          loading="lazy"
-      /></picture>
     </div>
   </div>
 </section>
