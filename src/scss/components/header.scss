@@ -1,5 +1,5 @@
 .header {
-  background: #f5f5f5;
+  background: #f7f9fc;
   padding: 8px 0;
   position: fixed;
   width: 100%;
@@ -67,11 +67,11 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    font-family: 'Funnel Sans', sans-serif;
-    font-weight: 300;
+    font-family: 'Manrope', sans-serif;
+    font-weight: 400;
     font-size: 12px;
     line-height: 1.5;
-    color: #232323;
+    color: #07102f;
     opacity: 0.8;
     width: 100%;
     max-width: max-content;
@@ -113,9 +113,9 @@
 }
 
 .menu-icon {
-  stroke: #232323;
+  stroke: #07102f;
 }
 
 .close-icon {
-  stroke: #232323;
+  stroke: #07102f;
 }
